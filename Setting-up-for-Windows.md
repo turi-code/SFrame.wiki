@@ -28,7 +28,7 @@ If you are confident that you will rarely be accessing repository files with bui
 
 # 4. install packages in msys2 environment
 
-Ddo this through the MSYS2 shell using "pacman -S <package name>"
+Do this through the MSYS2 shell using "pacman -S <package name>"
 
 - mingw-w64-x86_64-gcc
 - mingw-w64-x86_64-libidn
